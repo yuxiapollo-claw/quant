@@ -1,0 +1,13 @@
+[project]
+name = "quant20260510"
+version = "0.1.0"
+description = "Local-first A-share quant research and backtesting platform skeleton"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.5",
+]
+
